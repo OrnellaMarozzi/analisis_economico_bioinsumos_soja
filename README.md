@@ -41,6 +41,12 @@ El análisis incluye:
 7. Estimación teórica de potencia estadística y tamaño muestral.
 8. Ejercicio complementario de diseño en bloques completos al azar (DBCA).
 
+## Visualizaciones
+
+### Distribución del rendimiento por tratamiento
+
+![Distribución del rendimiento por tratamiento](imagenes/distribucion_rendimiento_tratamientos.png)
+
 ## Análisis económico
 
 La estimación económica utiliza los siguientes supuestos hipotéticos:
