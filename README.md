@@ -46,6 +46,7 @@ El análisis incluye:
 ### Distribución del rendimiento por tratamiento
 
 ![Distribución del rendimiento por tratamiento](imagenes/distribucion_rendimiento_tratamientos.png)
+**Interpretación:** El tratamiento A presentó rendimientos superiores al tratamiento B en las observaciones analizadas. También se observa una mayor dispersión de los rendimientos en A, mientras que B mostró valores más concentrados. Estos resultados son exploratorios y deben interpretarse considerando el tamaño reducido y el carácter simulado del conjunto de datos.
 
 ## Análisis económico
 
