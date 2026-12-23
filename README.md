@@ -48,6 +48,12 @@ El análisis incluye:
 ![Distribución del rendimiento por tratamiento](imagenes/distribucion_rendimiento_tratamientos.png)
 **Interpretación:** El tratamiento A presentó rendimientos superiores al tratamiento B en las observaciones analizadas. También se observa una mayor dispersión de los rendimientos en A, mientras que B mostró valores más concentrados. Estos resultados son exploratorios y deben interpretarse considerando el tamaño reducido y el carácter simulado del conjunto de datos.
 
+### Margen parcial promedio por tratamiento y campaña
+
+![Margen parcial promedio por tratamiento y campaña](imagenes/margen_parcial_promedio.png)
+
+**Interpretación:** El tratamiento A presentó un margen parcial promedio superior al tratamiento B en ambas campañas. La diferencia fue de 82 USD/ha en 2023/24 y 154 USD/ha en 2024/25. Esto refleja que, bajo los supuestos económicos utilizados, el mayor ingreso asociado al rendimiento de A compensó su mayor costo de bioinsumo.
+
 ## Análisis económico
 
 La estimación económica utiliza los siguientes supuestos hipotéticos:
