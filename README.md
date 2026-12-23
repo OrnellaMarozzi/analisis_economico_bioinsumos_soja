@@ -54,6 +54,12 @@ El análisis incluye:
 
 **Interpretación:** El tratamiento A presentó un margen parcial promedio superior al tratamiento B en ambas campañas. La diferencia fue de 82 USD/ha en 2023/24 y 154 USD/ha en 2024/25. Esto refleja que, bajo los supuestos económicos utilizados, el mayor ingreso asociado al rendimiento de A compensó su mayor costo de bioinsumo.
 
+### Variabilidad relativa del rendimiento por tratamiento
+
+![Coeficiente de variación por tratamiento](imagenes/coeficiente_variacion_tratamientos.png)
+
+**Interpretación:** El tratamiento B presentó un menor coeficiente de variación (3,64 %) que el tratamiento A (5,54 %), lo que indica una menor dispersión relativa de los rendimientos respecto de su media. Sin embargo, esta menor variabilidad no implica un mayor rendimiento promedio. Los resultados deben interpretarse considerando el tamaño reducido y el carácter simulado de los datos.
+
 ## Análisis económico
 
 La estimación económica utiliza los siguientes supuestos hipotéticos:
