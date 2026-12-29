@@ -32,7 +32,7 @@ Los datos son simulados y tienen fines exclusivamente educativos.
 
 El análisis incluye:
 
-1. Exploración y limpieza de datos.
+1. Exploración y validación de datos.
 2. Estadística descriptiva y comparación de tratamientos.
 3. Análisis de variabilidad mediante el coeficiente de variación.
 4. Comparación de rendimientos entre campañas.
