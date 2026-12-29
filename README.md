@@ -71,6 +71,16 @@ Se calcula el ingreso bruto por hectárea y se descuenta el costo del bioinsumo 
 
 Este indicador no representa la rentabilidad neta del cultivo, ya que no contempla otros costos de producción.
 
+## Principales resultados y conclusiones
+
+- El tratamiento A presentó un mayor rendimiento promedio que el tratamiento B en ambas campañas analizadas.
+- El tratamiento B mostró un menor coeficiente de variación (3,64 % frente a 5,54 %), indicando una menor dispersión relativa de los rendimientos en el conjunto de datos.
+- Desde el punto de vista económico, el tratamiento A obtuvo un mayor margen parcial promedio en ambas campañas, bajo los supuestos de precio y costos establecidos.
+- Las pruebas estadísticas arrojaron resultados diferentes según el método de comparación utilizado. Por lo tanto, la evidencia debe interpretarse con cautela.
+- El análisis permitió integrar herramientas de estadística descriptiva, inferencial y evaluación económica para comparar alternativas de manejo agrícola.
+
+En conjunto, el ejercicio muestra cómo Python puede utilizarse para analizar información productiva y económica aplicada a la agrobiotecnología. Debido al carácter simulado y al tamaño reducido de los datos, los resultados son exclusivamente didácticos y no permiten establecer recomendaciones agronómicas.
+
 ## Herramientas utilizadas
 
 - Python
